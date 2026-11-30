@@ -1,0 +1,28 @@
+{
+ "base": 100,
+ "codigo": {
+  "nucleo.py": "2736757d8e54f842373b7c36863d56b0391385b52c5a26e3bf2ee1aa781b7747",
+  "sombra_publica.py": "1c4d0833fbc4676efca74a88a06094fd69b69ce66d1a193e2ceb731397f25459",
+  "venue_deribit.py": "bbd790e1f1178c7b4cd5baf28542e0d1b979e315eac139e878d1071ada0485ca"
+ },
+ "codigo_sha256": "fde28ddd9bd949197a8adf9b0650ab0f53ff40a92a09af12753470da17dc057e",
+ "config_sha256": "489a56a67654d2997e256f65590632582f2d356f04c4f2f11c830bbc12b777e8",
+ "etiqueta": "SHADOW RUN",
+ "inicio": "2026-12-01",
+ "motores": [
+  "PREMIUMS",
+  "FORCED SELLING",
+  "WEEKEND"
+ ],
+ "proyecto": "finalcapital shadow",
+ "publicar_regla": false,
+ "readme_interno_sha256": "197be53067a365267acdc7e1e8131d213f0259c136d5159ad22c4e01a9ba4612",
+ "readme_publico_sha256": "36846dbe46b4ac4a4b789825da578bfb5b8dcadde7a832a623bb2d46d115878d",
+ "repositorio": "https://github.com/Krastomakiop/finalcapital-sombra",
+ "sombras": [
+  "FC Core",
+  "FC Perps · Hyperliquid",
+  "FC Perps · Deribit"
+ ],
+ "verificar_sha256": "f6fd82b88b7ac1043d4c03ddbf9e2821c764a2b161b0d57ea8e582d12d4cb9da"
+}

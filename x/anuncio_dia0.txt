@@ -1,0 +1,4 @@
+SHADOW RUN · day 0
+Public shadow runs from 2026-12-01: FC Core, FC Perps · Hyperliquid, FC Perps · Deribit. Index base 100, daily, win or lose.
+Rule and code: sha256 c547edf022e6d9f6c0017c767b4e242f50d3302f07cd220591156afb2bcb61e2
+verify: https://github.com/Krastomakiop/finalcapital-sombra
