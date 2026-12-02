@@ -1,0 +1,44 @@
+{
+ "etiqueta": "SHADOW RUN",
+ "inicio": "2026-12-01",
+ "base": 100,
+ "sombras": {
+  "FC Core": [
+   {
+    "fecha": "2026-12-01",
+    "indice": "100.618",
+    "pct_dia": "+0.62",
+    "pct_acum": "+0.62",
+    "indice_prudente": "100.618",
+    "pct_acum_prudente": "+0.62",
+    "avisos": "",
+    "huella_dia": "2b7fc69209ba1ed13ece977eb29151dc74f802b66214d188d5d4dc61968ae603"
+   }
+  ],
+  "FC Perps · Hyperliquid": [
+   {
+    "fecha": "2026-12-01",
+    "indice": "100.000",
+    "pct_dia": "+0.00",
+    "pct_acum": "+0.00",
+    "indice_prudente": "100.000",
+    "pct_acum_prudente": "+0.00",
+    "avisos": "",
+    "huella_dia": "2b7fc69209ba1ed13ece977eb29151dc74f802b66214d188d5d4dc61968ae603"
+   }
+  ],
+  "FC Perps · Deribit": [
+   {
+    "fecha": "2026-12-01",
+    "indice": "100.000",
+    "pct_dia": "+0.00",
+    "pct_acum": "+0.00",
+    "indice_prudente": "100.000",
+    "pct_acum_prudente": "+0.00",
+    "avisos": "",
+    "huella_dia": "2b7fc69209ba1ed13ece977eb29151dc74f802b66214d188d5d4dc61968ae603"
+   }
+  ]
+ },
+ "ultima_huella": "2b7fc69209ba1ed13ece977eb29151dc74f802b66214d188d5d4dc61968ae603"
+}
