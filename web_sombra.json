@@ -43,6 +43,16 @@
     "pct_acum_prudente": "-24.12",
     "avisos": "Days 1-4 Dec included PREMIUMS positions opened before day 0 (30-Nov book); they expired on 4-Dec 08:00 UTC. From 4-Dec, FC Core only holds positions opened from 1-Dec.",
     "huella_dia": "ead7bd8d75775ef0c035cc4090f16205a25bb7d7b60b126c5a98f8ef7bb1748e"
+   },
+   {
+    "fecha": "2026-12-05",
+    "indice": "73.561",
+    "pct_dia": "-3.85",
+    "pct_acum": "-26.44",
+    "indice_prudente": "72.987",
+    "pct_acum_prudente": "-27.01",
+    "avisos": "PREMIUMS 1 order(s) did not cross the book (never valued better than the model)",
+    "huella_dia": "e3526c003713d2bfea69f5a2a5eb16a45adbba5231dd9b28d27d17180eec50ac"
    }
   ],
   "FC Perps · Hyperliquid": [
@@ -85,6 +95,16 @@
     "pct_acum_prudente": "-11.64",
     "avisos": "Days 1-4 Dec included PREMIUMS positions opened before day 0 (30-Nov book); they expired on 4-Dec 08:00 UTC. From 4-Dec, FC Core only holds positions opened from 1-Dec.",
     "huella_dia": "ead7bd8d75775ef0c035cc4090f16205a25bb7d7b60b126c5a98f8ef7bb1748e"
+   },
+   {
+    "fecha": "2026-12-05",
+    "indice": "81.031",
+    "pct_dia": "-8.62",
+    "pct_acum": "-18.97",
+    "indice_prudente": "80.421",
+    "pct_acum_prudente": "-19.58",
+    "avisos": "",
+    "huella_dia": "e3526c003713d2bfea69f5a2a5eb16a45adbba5231dd9b28d27d17180eec50ac"
    }
   ],
   "FC Perps · Deribit": [
@@ -127,8 +147,18 @@
     "pct_acum_prudente": "-11.49",
     "avisos": "Days 1-4 Dec included PREMIUMS positions opened before day 0 (30-Nov book); they expired on 4-Dec 08:00 UTC. From 4-Dec, FC Core only holds positions opened from 1-Dec.",
     "huella_dia": "ead7bd8d75775ef0c035cc4090f16205a25bb7d7b60b126c5a98f8ef7bb1748e"
+   },
+   {
+    "fecha": "2026-12-05",
+    "indice": "82.015",
+    "pct_dia": "-9.03",
+    "pct_acum": "-17.99",
+    "indice_prudente": "80.519",
+    "pct_acum_prudente": "-19.48",
+    "avisos": "",
+    "huella_dia": "e3526c003713d2bfea69f5a2a5eb16a45adbba5231dd9b28d27d17180eec50ac"
    }
   ]
  },
- "ultima_huella": "ead7bd8d75775ef0c035cc4090f16205a25bb7d7b60b126c5a98f8ef7bb1748e"
+ "ultima_huella": "e3526c003713d2bfea69f5a2a5eb16a45adbba5231dd9b28d27d17180eec50ac"
 }
