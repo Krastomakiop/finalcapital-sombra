@@ -1,0 +1,5 @@
+SHADOW RUN · 2026-12-06 · base 100 = 1 Dec
+FC Core 73.969 (-26.03%; prudent -38.64%)
+FC Perps · Hyperliquid 85.886 (-14.11%; prudent -14.82%)
+FC Perps · Deribit 86.892 (-13.11%; prudent -14.69%)
+sha256 d7322096ddb1b4bbdf621af73cdb3c506d35f7131b6a8132ddbdec8a62fe0bf4
