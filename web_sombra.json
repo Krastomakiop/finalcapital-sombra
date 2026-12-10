@@ -83,6 +83,16 @@
     "pct_acum_prudente": "-39.34",
     "avisos": "PREMIUMS 1 order(s) did not cross the book (never valued better than the model); FORCED SELLING shadow degraded (trigger alarm); WEEKEND settlement still missing",
     "huella_dia": "f675a6b49b677fc6168890a4436a29eea1404bbe41e66e94f7e46e63d1573f20"
+   },
+   {
+    "fecha": "2026-12-09",
+    "indice": "69.303",
+    "pct_dia": "-5.43",
+    "pct_acum": "-30.70",
+    "indice_prudente": "57.321",
+    "pct_acum_prudente": "-42.68",
+    "avisos": "PREMIUMS 2 order(s) did not cross the book (never valued better than the model); WEEKEND settlement still missing",
+    "huella_dia": "3d37ecd5823eebb4be5b269fdd03bcf88871179436a2c1f93816056de80b7fad"
    }
   ],
   "FC Perps · Hyperliquid": [
@@ -165,6 +175,16 @@
     "pct_acum_prudente": "-16.72",
     "avisos": "FORCED SELLING shadow degraded (trigger alarm)",
     "huella_dia": "f675a6b49b677fc6168890a4436a29eea1404bbe41e66e94f7e46e63d1573f20"
+   },
+   {
+    "fecha": "2026-12-09",
+    "indice": "84.004",
+    "pct_dia": "-0.38",
+    "pct_acum": "-16.00",
+    "indice_prudente": "82.915",
+    "pct_acum_prudente": "-17.09",
+    "avisos": "",
+    "huella_dia": "3d37ecd5823eebb4be5b269fdd03bcf88871179436a2c1f93816056de80b7fad"
    }
   ],
   "FC Perps · Deribit": [
@@ -247,8 +267,18 @@
     "pct_acum_prudente": "-16.25",
     "avisos": "FORCED SELLING shadow degraded (trigger alarm)",
     "huella_dia": "f675a6b49b677fc6168890a4436a29eea1404bbe41e66e94f7e46e63d1573f20"
+   },
+   {
+    "fecha": "2026-12-09",
+    "indice": "84.991",
+    "pct_dia": "-0.39",
+    "pct_acum": "-15.01",
+    "indice_prudente": "83.395",
+    "pct_acum_prudente": "-16.60",
+    "avisos": "",
+    "huella_dia": "3d37ecd5823eebb4be5b269fdd03bcf88871179436a2c1f93816056de80b7fad"
    }
   ]
  },
- "ultima_huella": "f675a6b49b677fc6168890a4436a29eea1404bbe41e66e94f7e46e63d1573f20"
+ "ultima_huella": "3d37ecd5823eebb4be5b269fdd03bcf88871179436a2c1f93816056de80b7fad"
 }
