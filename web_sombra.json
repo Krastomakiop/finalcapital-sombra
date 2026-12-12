@@ -103,6 +103,16 @@
     "pct_acum_prudente": "-37.43",
     "avisos": "WEEKEND settlement still missing",
     "huella_dia": "37d3c22a0392b68ab47df1403524fee1e9811c6c4ec55850724b38e9ee44b92a"
+   },
+   {
+    "fecha": "2026-12-11",
+    "indice": "76.923",
+    "pct_dia": "+1.66",
+    "pct_acum": "-23.08",
+    "indice_prudente": "63.605",
+    "pct_acum_prudente": "-36.40",
+    "avisos": "WEEKEND 2026-12-04 never settled (prudent kept max loss)",
+    "huella_dia": "9029a07b47b37640afc1df190da4352a7b1d4e38f08012cf67c59c4772fa7e1d"
    }
   ],
   "FC Perps · Hyperliquid": [
@@ -205,6 +215,16 @@
     "pct_acum_prudente": "-17.09",
     "avisos": "",
     "huella_dia": "37d3c22a0392b68ab47df1403524fee1e9811c6c4ec55850724b38e9ee44b92a"
+   },
+   {
+    "fecha": "2026-12-11",
+    "indice": "84.004",
+    "pct_dia": "+0.00",
+    "pct_acum": "-16.00",
+    "indice_prudente": "82.915",
+    "pct_acum_prudente": "-17.09",
+    "avisos": "",
+    "huella_dia": "9029a07b47b37640afc1df190da4352a7b1d4e38f08012cf67c59c4772fa7e1d"
    }
   ],
   "FC Perps · Deribit": [
@@ -307,8 +327,18 @@
     "pct_acum_prudente": "-16.60",
     "avisos": "",
     "huella_dia": "37d3c22a0392b68ab47df1403524fee1e9811c6c4ec55850724b38e9ee44b92a"
+   },
+   {
+    "fecha": "2026-12-11",
+    "indice": "84.991",
+    "pct_dia": "+0.00",
+    "pct_acum": "-15.01",
+    "indice_prudente": "83.395",
+    "pct_acum_prudente": "-16.60",
+    "avisos": "",
+    "huella_dia": "9029a07b47b37640afc1df190da4352a7b1d4e38f08012cf67c59c4772fa7e1d"
    }
   ]
  },
- "ultima_huella": "37d3c22a0392b68ab47df1403524fee1e9811c6c4ec55850724b38e9ee44b92a"
+ "ultima_huella": "9029a07b47b37640afc1df190da4352a7b1d4e38f08012cf67c59c4772fa7e1d"
 }
